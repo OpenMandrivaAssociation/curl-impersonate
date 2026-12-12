@@ -17,7 +17,6 @@ Source6:	https://github.com/ngtcp2/ngtcp2/releases/download/v1.20.0/ngtcp2-1.20.
 Source7:	https://github.com/ngtcp2/nghttp3/releases/download/v1.15.0/nghttp3-1.15.0.tar.bz2
 Source8:	https://github.com/curl/curl/archive/curl-8_21_0.tar.gz
 
-BuildRequires:	clang
 BuildRequires:	cmake
 BuildRequires:	ninja
 BuildRequires:	patch
